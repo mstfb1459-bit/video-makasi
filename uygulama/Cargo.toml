@@ -1,0 +1,17 @@
+[package]
+name = "video-makasi"
+version = "1.0.0"
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "VideoMakasi"
+path = "src/main.rs"
+
+[dependencies]
+corseus-ortak = { workspace = true, features = ["film"] }
+serde.workspace = true
+windows-sys = { workspace = true, features = ["Win32_Media", "Win32_Media_Audio", "Win32_Storage_FileSystem"] }
+
+[build-dependencies]
+corseus-yapim.workspace = true

@@ -1,0 +1,39 @@
+//! Corseus masaüstü uygulamalarının ortak parçaları: labirent küp simgesi,
+//! seçilebilir renkler, düğmeler, açılış/kapanış, Windows tepsisi, ses ve pencere işleri.
+pub mod cam;
+pub mod depo;
+pub mod dil;
+pub mod dosya;
+#[cfg(feature = "film")]
+pub mod film;
+#[cfg(feature = "film")]
+pub mod kodla;
+#[cfg(feature = "film")]
+pub mod mp4;
+pub mod kabuk;
+pub mod kayit;
+pub mod kup;
+pub mod menu;
+pub mod ofis;
+#[cfg(feature = "pdf")]
+pub mod pdf;
+#[cfg(feature = "resim")]
+pub mod resim;
+#[cfg(feature = "resim")]
+pub use image;
+pub mod ses;
+pub mod surec;
+#[cfg(feature = "tablo")]
+pub mod tablo;
+pub mod takvim;
+pub mod tema;
+pub mod tepsi;
+pub mod ton;
+pub mod tus;
+pub mod win;
+pub mod yazdir;
+
+pub use chrono;
+pub use serde_json;
+pub use eframe;
+pub use eframe::egui;
